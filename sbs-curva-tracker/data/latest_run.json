@@ -23,13 +23,13 @@
   },
   "CBCRS": {
     "tipo_curva": "CBCRS",
-    "ejecutado_utc": "2026-12-02T23:24:42.603995Z",
-    "fecha_inicio_consultada": "2026-11-27",
-    "fecha_fin_consultada": "2026-12-02",
+    "ejecutado_utc": "2026-12-04T02:30:25.296538Z",
+    "fecha_inicio_consultada": "2026-11-29",
+    "fecha_fin_consultada": "2026-12-04",
     "status": "ok",
     "nombre": "Curva Banco Central de Reserva CDBCRP",
-    "registros_totales": 758,
-    "registros_agregados_hoy": 2,
-    "ultima_fecha_dato": "2026-12-02"
+    "registros_totales": 759,
+    "registros_agregados_hoy": 1,
+    "ultima_fecha_dato": "2026-12-03"
   }
 }
