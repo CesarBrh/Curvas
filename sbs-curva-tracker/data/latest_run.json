@@ -12,14 +12,14 @@
   },
   "CCPEDS": {
     "tipo_curva": "CCPEDS",
-    "ejecutado_utc": "2026-12-02T23:16:31.950824Z",
-    "fecha_inicio_consultada": "2026-11-27",
-    "fecha_fin_consultada": "2026-12-02",
+    "ejecutado_utc": "2026-12-04T02:28:18.714717Z",
+    "fecha_inicio_consultada": "2026-11-29",
+    "fecha_fin_consultada": "2026-12-04",
     "status": "ok",
     "nombre": "Curva Cupón Cero Dólares Globales",
-    "registros_totales": 758,
-    "registros_agregados_hoy": 2,
-    "ultima_fecha_dato": "2026-12-02"
+    "registros_totales": 759,
+    "registros_agregados_hoy": 1,
+    "ultima_fecha_dato": "2026-12-03"
   },
   "CBCRS": {
     "tipo_curva": "CBCRS",
