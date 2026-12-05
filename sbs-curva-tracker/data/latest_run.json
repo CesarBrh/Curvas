@@ -10,14 +10,12 @@
   },
   "CCPEDS": {
     "tipo_curva": "CCPEDS",
-    "ejecutado_utc": "2026-12-04T02:28:18.714717Z",
-    "fecha_inicio_consultada": "2026-11-29",
-    "fecha_fin_consultada": "2026-12-04",
-    "status": "ok",
-    "nombre": "Curva Cupón Cero Dólares Globales",
-    "registros_totales": 759,
-    "registros_agregados_hoy": 1,
-    "ultima_fecha_dato": "2026-12-03"
+    "ejecutado_utc": "2026-12-05T09:41:38.986428Z",
+    "fecha_inicio_consultada": "2026-11-30",
+    "fecha_fin_consultada": "2026-12-05",
+    "status": "error",
+    "error": "Timeout esperando respuesta de SBS para CCPEDS: Timeout 30000ms exceeded while waiting for event \"download\"\n=========================== logs ===========================\nwaiting for event \"download\"\n============================================================",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/Curvas/Curvas/sbs-curva-tracker/scripts/fetch_curva.py\", line 97, in descargar_excel\n    with page.expect_download(timeout=30000) as download_info:\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/_sync_base.py\", line 85, in __exit__\n    self._event.value\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/playwright/_impl/_sync_base.py\", line 59, in value\n    raise exception\nplaywright._impl._errors.TimeoutError: Timeout 30000ms exceeded while waiting for event \"download\"\n=========================== logs ===========================\nwaiting for event \"download\"\n============================================================\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Curvas/Curvas/sbs-curva-tracker/scripts/fetch_curva.py\", line 249, in main\n    excel_path = descargar_excel(args.tipo_curva, fecha_inicio, fecha_fin, headful=args.headful)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Curvas/Curvas/sbs-curva-tracker/scripts/fetch_curva.py\", line 106, in descargar_excel\n    raise RuntimeError(f\"Timeout esperando respuesta de SBS para {tipo_curva}: {e}\")\nRuntimeError: Timeout esperando respuesta de SBS para CCPEDS: Timeout 30000ms exceeded while waiting for event \"download\"\n=========================== logs ===========================\nwaiting for event \"download\"\n============================================================\n"
   },
   "CBCRS": {
     "tipo_curva": "CBCRS",
