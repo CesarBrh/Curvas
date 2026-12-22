@@ -1,14 +1,14 @@
 {
   "CCPSS": {
     "tipo_curva": "CCPSS",
-    "ejecutado_utc": "2026-12-19T06:50:27.674398Z",
-    "fecha_inicio_consultada": "2026-12-14",
-    "fecha_fin_consultada": "2026-12-19",
+    "ejecutado_utc": "2026-12-22T07:51:52.364198Z",
+    "fecha_inicio_consultada": "2026-12-17",
+    "fecha_fin_consultada": "2026-12-22",
     "status": "ok",
     "nombre": "Curva Soberana Soles",
-    "registros_totales": 769,
+    "registros_totales": 770,
     "registros_agregados_hoy": 1,
-    "ultima_fecha_dato": "2026-12-18"
+    "ultima_fecha_dato": "2026-12-21"
   },
   "CCPEDS": {
     "tipo_curva": "CCPEDS",
